@@ -78,7 +78,7 @@ jobs:
   #   steps:
   #     - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
   #       with: { ref: ${{ needs.tag-version.outputs.tag }} }
-  #     - uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2 # v10.3.3
+  #     - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
   #     - run: uv build
   #     - run: uv publish --trusted-publishing always
 
@@ -106,7 +106,7 @@ jobs:
           # write-scoped token in .git/config. The release action reads
           # its token from the job, not from git.
           persist-credentials: false
-      - uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2 # v10.3.3
+      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
         with:
           # Release builds shouldn't restore a shared cache.
           enable-cache: false
