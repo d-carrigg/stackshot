@@ -136,14 +136,14 @@ jobs:
       - name: Rename for platform
         shell: bash
         run: mv "dist/stackshot${{ matrix.ext }}" "dist/${{ matrix.asset }}"
-      - uses: softprops/action-gh-release@efb35369e0ad2afab669f228072c1b0d510eae64 # v3
+      - uses: softprops/action-gh-release@8a0cd651e5b2365bd640854a3fa5dfc70e4875f3 # v3
         with:
           tag_name: ${{ needs.tag-version.outputs.tag }}
           files: dist/${{ matrix.asset }}
           fail_on_unmatched_files: true
       - name: Attach license bundle to release
         if: matrix.os == 'ubuntu-latest'
-        uses: softprops/action-gh-release@efb35369e0ad2afab669f228072c1b0d510eae64 # v3
+        uses: softprops/action-gh-release@8a0cd651e5b2365bd640854a3fa5dfc70e4875f3 # v3
         with:
           tag_name: ${{ needs.tag-version.outputs.tag }}
           files: |
